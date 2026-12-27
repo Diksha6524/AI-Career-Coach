@@ -5,6 +5,7 @@ import aiCareerCoach.model.linkedin.CareerPathConnection;
 import aiCareerCoach.model.quizResponse.QuizDataInput;
 import aiCareerCoach.model.resumeBuilder.ResumeWrapper;
 import aiCareerCoach.model.roadmap.SkillsRoadmapResponse;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import org.springframework.data.annotation.CreatedDate;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.annotation.LastModifiedDate;
@@ -27,6 +28,7 @@ public class Users {
     private String id;   // MongoDB uses String/ObjectId for IDs
     @Indexed(unique = true)
     private String username;
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY) // never send the password hash back
     private String password;
 
 
