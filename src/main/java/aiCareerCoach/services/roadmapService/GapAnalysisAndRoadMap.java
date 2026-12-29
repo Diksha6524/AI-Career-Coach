@@ -19,7 +19,7 @@ import java.util.Map;
 
 @Service
 public class GapAnalysisAndRoadMap {
-    @Value("classpath:customPrompts/personalizedRoadMap.st")
+    @Value("classpath:customPrompts/personalizedRoadmap.st")
     private Resource resource;
     private final ExtractingQuizData extractingQuizData;
     private final UserDataWrapper userData;
