@@ -32,4 +32,4 @@ Keys:id ,name.
 interests: {Interests}
 Keys:id, name.
 
-Ensure that the JSON keys match the above exactly. If any field is missing, generate appropriate values based on the data provided.
+Ensure that the JSON keys match the above exactly. Never invent experience, certifications, achievements, dates or numbers. If something is missing, leave it empty, even if an instruction above says to generate it.
